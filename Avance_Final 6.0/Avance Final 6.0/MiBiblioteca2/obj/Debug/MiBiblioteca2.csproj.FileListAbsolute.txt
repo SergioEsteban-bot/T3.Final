@@ -1,0 +1,9 @@
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\bin\Debug\MiBiblioteca2.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\bin\Debug\MiBiblioteca2.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\bin\Debug\MiBiblioteca.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\bin\Debug\MiBiblioteca.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\obj\Debug\MiBiblioteca2.csproj.AssemblyReference.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\obj\Debug\MiBiblioteca2.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\obj\Debug\MiBiblio.48602313.Up2Date
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\obj\Debug\MiBiblioteca2.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\MiBiblioteca2\obj\Debug\MiBiblioteca2.pdb

@@ -1,0 +1,12 @@
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\Avance Final 6.0.exe.config
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\Avance Final 6.0.exe
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\Avance Final 6.0.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\MiBiblioteca.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\MiBiblioteca2.dll
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\MiBiblioteca2.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\bin\Debug\MiBiblioteca.pdb
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\obj\Debug\Avance Final 6.0.csproj.AssemblyReference.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\obj\Debug\Avance Final 6.0.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\obj\Debug\Avance F.4B9F5823.Up2Date
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\obj\Debug\Avance Final 6.0.exe
+C:\Users\user\Documents\T3 para fundamentos\Codigo\Avance\Avance Final 2.0\Avance_Final 6.0\Avance Final 6.0\Avance Final 6.0\obj\Debug\Avance Final 6.0.pdb
